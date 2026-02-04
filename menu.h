@@ -9,4 +9,6 @@
 
 // menu function declarations
 
+void printMenuOptions();
+
 #endif /* MENU_H_ */
